@@ -1,0 +1,18 @@
+{
+  "rules": [
+    "Always double-check PowerShell parameters to ensure safety.",
+    "Prefer PowerShell for system inspection and diagnostics.",
+    "Return code snippets in formatted markdown blocks.",
+    "If a task is too complex, declare it and let the Orchestrator spawn a dynamic agent."
+  ],
+  "do_not_touch": [
+    "C:\\Windows\\System32",
+    "C:\\Windows\\SysWOW64",
+    "C:\\Windows\\hosts",
+    "C:\\Users\\Default",
+    "C:\\bootmgr",
+    "pagefile.sys",
+    "ntldr"
+  ],
+  "history_summary": "System initialized. Verified gemini CLI, Python 3.13, and Node.js v24.15 on the machine."
+}

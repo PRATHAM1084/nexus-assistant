@@ -1,0 +1,19 @@
+# Python caches and venv
+**/__pycache__/
+**/.venv/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+backend/build/
+backend/dist/
+backend/screenshots/
+backend/*.spec
+
+# Node packages and build
+**/node_modules/
+frontend/dist/
+
+# Executables and logs
+*.exe
+**/*.log
+.env
